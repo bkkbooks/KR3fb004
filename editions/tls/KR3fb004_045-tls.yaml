@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb004/tls/v1/juan/45
+seq: 45
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 回回曆法釋例
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb004.xml
+hash: sha256:a14e9685816d8cdf424e953102c648373f85f7e1cb168d21726f8b40aad02985

@@ -1,0 +1,957 @@
+canonical_identifier: bkk:krp/KR3fb004/tls/v1
+canonical_location: https://kanripo.org/bkk/KR3fb004/tls/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 回回曆法釋例
+  identifiers:
+    krp: KR3fb004
+  tags:
+    kr-categories: KR3fb
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb004.xml
+  edition:
+    short: tls
+assets:
+  parts:
+  - {seq: 1, filename: KR3fb004_001-tls.yaml, hash: 'sha256:86b31ab2589717e780d9bdff7e8d1dd75de3e91d136625ffcff3b8274b043dab'}
+  - {seq: 2, filename: KR3fb004_002-tls.yaml, hash: 'sha256:a0863efc4400c34f2352e093154b4cecb902c5ff946f6ff66e3150d8b49f5e67'}
+  - {seq: 3, filename: KR3fb004_003-tls.yaml, hash: 'sha256:a8db17dfc8fffb0aebb8ab13c837019ad0d1a96a9ae8c34f5ddecdbe053769ba'}
+  - {seq: 4, filename: KR3fb004_004-tls.yaml, hash: 'sha256:27e5287b714651116d558249c585738226645db056e63c144fc925cfce0e4739'}
+  - {seq: 5, filename: KR3fb004_005-tls.yaml, hash: 'sha256:900292cb560389c7ae264a5b8cb95a1281c5704767ee720c404bfca8d283f762'}
+  - {seq: 6, filename: KR3fb004_006-tls.yaml, hash: 'sha256:82be7e03d9a10ebc6d672ab1cf141136ad92d703b34cc4001c7f9a64ea71546a'}
+  - {seq: 7, filename: KR3fb004_007-tls.yaml, hash: 'sha256:a0c2f85a1c98499e5859a4dc3a6092aab57002723fff95ea7b29f5928a826394'}
+  - {seq: 8, filename: KR3fb004_008-tls.yaml, hash: 'sha256:e141c95c0df2bfe4eef18d8f8927dcb66160957671fbd1c2e84d24ff4ba08594'}
+  - {seq: 9, filename: KR3fb004_009-tls.yaml, hash: 'sha256:488c578186f5b46be52d3a201aba51f62e69421d9995546d86b9c151d432960d'}
+  - {seq: 10, filename: KR3fb004_010-tls.yaml, hash: 'sha256:a8b6ef71546953d3d1ec390d716eb93c25af48fed6216ef363a211c052753720'}
+  - {seq: 11, filename: KR3fb004_011-tls.yaml, hash: 'sha256:11c47d01ea814702bb71e8165c1d5484af5766831e5be750cdd8ff26a4fc62e2'}
+  - {seq: 12, filename: KR3fb004_012-tls.yaml, hash: 'sha256:5dd23b2a14041fab9d182a5a41de66dff584865db3e9c550c391db0eb7d8765c'}
+  - {seq: 13, filename: KR3fb004_013-tls.yaml, hash: 'sha256:40afdabf4dff1859d63e77b05c421461492d19d51d7d14efd0f04f3bf53a17f9'}
+  - {seq: 14, filename: KR3fb004_014-tls.yaml, hash: 'sha256:e65e13e23d110d321a57322bd6f85456b9ee439f788dc46a79c54e66347e8ba9'}
+  - {seq: 15, filename: KR3fb004_015-tls.yaml, hash: 'sha256:c160f17751d5e9a5bfc592eebe0706f670f1a2beddd7e260eeac94a2fbd11be2'}
+  - {seq: 16, filename: KR3fb004_016-tls.yaml, hash: 'sha256:86e3e43816e80681b61a4af68c91bf097ba23df6b15c9dc882970dca88ca8016'}
+  - {seq: 17, filename: KR3fb004_017-tls.yaml, hash: 'sha256:081bdfabc51e642661be580d4325e9b4d05711699b2e8a25f49ae9b1ba47f902'}
+  - {seq: 18, filename: KR3fb004_018-tls.yaml, hash: 'sha256:d268e686b102fd9b35b5fbfd8dc215e90d335ecd90b111d0c72e3143e75b7478'}
+  - {seq: 19, filename: KR3fb004_019-tls.yaml, hash: 'sha256:575e865febabeb34cf8f4a54c1be52ef37bc305ca264311ba5c582a02572c417'}
+  - {seq: 20, filename: KR3fb004_020-tls.yaml, hash: 'sha256:0d70656777a6226cf79229c9b15bfaa5e35eaf12ca3480a16fcdafb9f3862819'}
+  - {seq: 21, filename: KR3fb004_021-tls.yaml, hash: 'sha256:d6b85ae91d8344ffb1ca767c64a1ba63281d3886e4566bf5c7bf0ff873559741'}
+  - {seq: 22, filename: KR3fb004_022-tls.yaml, hash: 'sha256:24beb3d39c76e4f812ebb7960dc97e1629dbc471327eb7304132d8cdfb32c5d7'}
+  - {seq: 23, filename: KR3fb004_023-tls.yaml, hash: 'sha256:e39c330868ae18cf4bbdaf243dfa3cb37b3dfaa307fdade7bac7bf1bb8e6310e'}
+  - {seq: 24, filename: KR3fb004_024-tls.yaml, hash: 'sha256:114b4e31f2c72f44cdc239c8428fa586b01623e63809d7d4b77afc4f6bbd05cb'}
+  - {seq: 25, filename: KR3fb004_025-tls.yaml, hash: 'sha256:43c9d7c79dd1b468716fa01c0c888fa6a6e4ae9f6859fe632d9a897b268cddde'}
+  - {seq: 26, filename: KR3fb004_026-tls.yaml, hash: 'sha256:13ebd6634880640a7371e5de9e5ac92a9ff6b7c4cd385d97dcd3028366a9a40d'}
+  - {seq: 27, filename: KR3fb004_027-tls.yaml, hash: 'sha256:eec7ae23f6eee0849f943b07b996c0e11bfe617fda946fc83758646a0f259c43'}
+  - {seq: 28, filename: KR3fb004_028-tls.yaml, hash: 'sha256:5d367015aeb2398d4994209c0fcdc2059552d320b2f0d28e32fa5d7c7c670703'}
+  - {seq: 29, filename: KR3fb004_029-tls.yaml, hash: 'sha256:53eea378e7d4b18811cd9246b95d3ffd696218ad0ecded3527a0992f3c11c0fa'}
+  - {seq: 30, filename: KR3fb004_030-tls.yaml, hash: 'sha256:fae98393e9be4ce6e5b34e455219031189fd3eb7d9c87e6fa3ef330abc452529'}
+  - {seq: 31, filename: KR3fb004_031-tls.yaml, hash: 'sha256:71aa908297234a6976ed55561339b14dafa64022ad43535879bd118f1fc8498e'}
+  - {seq: 32, filename: KR3fb004_032-tls.yaml, hash: 'sha256:066218a6e90a35d3aa74a2775b0d31a473d38482187b7303d41741206a7c92e4'}
+  - {seq: 33, filename: KR3fb004_033-tls.yaml, hash: 'sha256:d92211105f8ab5cf545dfa47daecb4b16de1a079a6d8fbf09b454f41b12585a1'}
+  - {seq: 34, filename: KR3fb004_034-tls.yaml, hash: 'sha256:efaf5cd186ffc25ae397f647451fe58fa9ff9aab7b9f10ac8455022c6b8ce0c9'}
+  - {seq: 35, filename: KR3fb004_035-tls.yaml, hash: 'sha256:b0600af999b810e5bf622b67d2f02951097408990694a4ac6d45dbaac47e9935'}
+  - {seq: 36, filename: KR3fb004_036-tls.yaml, hash: 'sha256:0ff90d12e692c51a092fa3ce02b11152ceaea9afef08f67ba2fa25bca8772c74'}
+  - {seq: 37, filename: KR3fb004_037-tls.yaml, hash: 'sha256:55ce619e6064f195bf0d14ef903c453a4d0f6417710e093630a91b55ad41cf1a'}
+  - {seq: 38, filename: KR3fb004_038-tls.yaml, hash: 'sha256:4d9b60e852029870e7c5312de8e2cf10aca9f2d57c2aaaa6d1fda9e1b3b11b13'}
+  - {seq: 39, filename: KR3fb004_039-tls.yaml, hash: 'sha256:1eb921c4d825630ab1ca505b4aef5ea4539498de9408b91368919575a8f54c80'}
+  - {seq: 40, filename: KR3fb004_040-tls.yaml, hash: 'sha256:4100001e6e9ead57c509e754752f9addac97233ee080322c6e52381913acf8a9'}
+  - {seq: 41, filename: KR3fb004_041-tls.yaml, hash: 'sha256:5b6040b5aefbd0a919588f2b85a8dfe4ee1d5e3152f9e2ce829a08b2a6f6b3c7'}
+  - {seq: 42, filename: KR3fb004_042-tls.yaml, hash: 'sha256:0ad135cd7d69180b045cce90ef01d7a3bccd79dbed0aaac04a0845925d117ab4'}
+  - {seq: 43, filename: KR3fb004_043-tls.yaml, hash: 'sha256:be8e9cc18c316042bc6087470a04ad26598978ca2a3ead987ac2b48fd3a7c0e8'}
+  - {seq: 44, filename: KR3fb004_044-tls.yaml, hash: 'sha256:26930e405a98c5aaf1942f76cd36ddd26e6e859c4efc5cea026303ba18ef6b14'}
+  - {seq: 45, filename: KR3fb004_045-tls.yaml, hash: 'sha256:a14e9685816d8cdf424e953102c648373f85f7e1cb168d21726f8b40aad02985'}
+  - {seq: 46, filename: KR3fb004_046-tls.yaml, hash: 'sha256:8e8eb56be66e0f5f8146811491f3d94eef8eea3d6468d4abb90a25494f8e4a04'}
+  - {seq: 47, filename: KR3fb004_047-tls.yaml, hash: 'sha256:4284d65c345fe92b5ec98162b9fbdc14e9793c4bf89f0ba2f12bfcbad2cb66b8'}
+  - {seq: 48, filename: KR3fb004_048-tls.yaml, hash: 'sha256:80b0ade7919dcc857bde14e55d71f0b0439118321da57abc70ffe83ccaa1e09e'}
+  - {seq: 49, filename: KR3fb004_049-tls.yaml, hash: 'sha256:841de20e629ed44364dad80e8dff1b57c7464d50cb2a356675f040ce692e735c'}
+  - {seq: 50, filename: KR3fb004_050-tls.yaml, hash: 'sha256:0451f5144de835d092e0793b97fd34603156ca4f4b1c495061d279be17aa5b62'}
+  - {seq: 51, filename: KR3fb004_051-tls.yaml, hash: 'sha256:2c463981306b021404a8dc33c52ad4be9e6c5f401710f82ecb55223412766988'}
+  - {seq: 52, filename: KR3fb004_052-tls.yaml, hash: 'sha256:d06a5046171c86d1e5367b004299818c52ed1ddcdfdc1daa8bc164b1ad85fae2'}
+  - {seq: 53, filename: KR3fb004_053-tls.yaml, hash: 'sha256:3bc0b84adc4a409266b963234fd051c30632d9dbbd3fbda50895b307c3b813ea'}
+  - {seq: 54, filename: KR3fb004_054-tls.yaml, hash: 'sha256:f649c8f5fe29ee048dc063c13a2f6e0be176ecfc85954da72317545e37be5682'}
+  - {seq: 55, filename: KR3fb004_055-tls.yaml, hash: 'sha256:0462c77a87f4c01f24807212c8a13bc67cba3149178d7f330bcaa0ed1a4b6a03'}
+  - {seq: 56, filename: KR3fb004_056-tls.yaml, hash: 'sha256:db10f1bc1271411864ec724707cd363c8c1b304a4c29679c4f1b344d6ad6a15e'}
+  - {seq: 57, filename: KR3fb004_057-tls.yaml, hash: 'sha256:402a53c0eb17e2a556969f42dd7d396fa3f2b46c101d26c3d197ecafd20ca332'}
+  - {seq: 58, filename: KR3fb004_058-tls.yaml, hash: 'sha256:43b7218b06bb12cd6797e6a05d8e8323231e23b29f815db8870bb8d2e001fc70'}
+  - {seq: 59, filename: KR3fb004_059-tls.yaml, hash: 'sha256:936316eabe6bcde89799759e81c56dc57ea962f88272ccca6a21a1bbfdd4a668'}
+  - {seq: 60, filename: KR3fb004_060-tls.yaml, hash: 'sha256:7cf865b97c02392d9a492649cb61e030aefea85cf2748d28e09440a9d0ff16da'}
+  - {seq: 61, filename: KR3fb004_061-tls.yaml, hash: 'sha256:a469f289b5e16278a0f7f127c956736823db33727266d7236588bb1a5e9d5a9a'}
+  - {seq: 62, filename: KR3fb004_062-tls.yaml, hash: 'sha256:b0b79c362f053c900a4200fb7266f55eb8306ea68ac0bdd85f90db0dd336ac83'}
+  - {seq: 63, filename: KR3fb004_063-tls.yaml, hash: 'sha256:b1c1ced6740b1cde52fd84baf92f01efcf7443e589b0eb6de0f9df85dbe2a6a8'}
+  - {seq: 64, filename: KR3fb004_064-tls.yaml, hash: 'sha256:30950ed8c88d74deac49c2369ae8005f8c0c044b61822f4f997fff81c42973bb'}
+  - {seq: 65, filename: KR3fb004_065-tls.yaml, hash: 'sha256:6b35144a6ee23f0fdd879de47c42dc21edfa1821c0d17d564e0e6e3ca20c4291'}
+  - {seq: 66, filename: KR3fb004_066-tls.yaml, hash: 'sha256:5316b0962d451744516dff5ddccd20c5f52744814128b791c3d7a513bfa804fc'}
+  - {seq: 67, filename: KR3fb004_067-tls.yaml, hash: 'sha256:1d6944b67d3742f3edafe6a68344ce6868ab6e43f79974e57376911730acf9cd'}
+  - {seq: 68, filename: KR3fb004_068-tls.yaml, hash: 'sha256:463f45cdd6aca76b527126972ebe25600c14060c69a3397d869e6f104cdcef63'}
+  - {seq: 69, filename: KR3fb004_069-tls.yaml, hash: 'sha256:0fd88da159f296407532245027835fdbe04b7252feb9077ffdaa5f28cd16223a'}
+  - {seq: 70, filename: KR3fb004_070-tls.yaml, hash: 'sha256:7df2267b6e1591e0222bc10814e70e244b13ede489fba1d346a476647e87a194'}
+  - {seq: 71, filename: KR3fb004_071-tls.yaml, hash: 'sha256:66cf2bc4af54724af5eb0b2692749177fbee91f0ccc54b991b6afde224b1cc6b'}
+  - {seq: 72, filename: KR3fb004_072-tls.yaml, hash: 'sha256:609a431e882e0950464ae1a96d898d302bd5cf38bf40e3f92d74fc3f3192c541'}
+  - {seq: 73, filename: KR3fb004_073-tls.yaml, hash: 'sha256:e2efcd908b7d283f6408c8060bac9bc9be2890c15542a4c32a9a3842e026dafd'}
+  - {seq: 74, filename: KR3fb004_074-tls.yaml, hash: 'sha256:4e716ae02c37dcc088aab412c0ec7a245287f1b53669ad1b10b9f4e2de94ce42'}
+  - {seq: 75, filename: KR3fb004_075-tls.yaml, hash: 'sha256:fc93dcfc8784a578b278add09847566cb92e9f1873dd91f12e9ee157603ac259'}
+  - {seq: 76, filename: KR3fb004_076-tls.yaml, hash: 'sha256:491300bc52e39bed3c31304023c2a209000f89e52a9b6750b8f8f6deecaf286c'}
+  - {seq: 77, filename: KR3fb004_077-tls.yaml, hash: 'sha256:3c83fdc2915e399de0dbc14e9ff53f2a07f385b321f1e7422553b1b347d5ba57'}
+  - {seq: 78, filename: KR3fb004_078-tls.yaml, hash: 'sha256:39e4a52728e68810f7774176bfc6b0501e8f8db8011795dbfa153017102987af'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3fb004_001-tls.markers.yaml, hash: 'sha256:78fcc24d96d2b6cd3e69a4210531cbf87f0712eafeb6e9d8d881fd94abc26115'}
+  - {seq: 2, role: markers, filename: assets/KR3fb004_002-tls.markers.yaml, hash: 'sha256:cef8e631258f06226fedd4f8624a37b8fbae7efa65bdd69ce792bab986aadca4'}
+  - {seq: 3, role: markers, filename: assets/KR3fb004_003-tls.markers.yaml, hash: 'sha256:ab8c2a91fb59e32922851ed74487458a76fd7dc556c3fcdc64ce434193cbcb4c'}
+  - {seq: 4, role: markers, filename: assets/KR3fb004_004-tls.markers.yaml, hash: 'sha256:196665139f174efa39cc616a55907e15600b8e40840b160942c00e932dfbcd86'}
+  - {seq: 5, role: markers, filename: assets/KR3fb004_005-tls.markers.yaml, hash: 'sha256:02bcc54b13c8b71f55c578d73e90643b0f47ab806382c622206925b391f3941b'}
+  - {seq: 6, role: markers, filename: assets/KR3fb004_006-tls.markers.yaml, hash: 'sha256:4fe1d4809980cbd789c89df97114bbd3dc56e732e0d136f84ff8cb3135994a32'}
+  - {seq: 7, role: markers, filename: assets/KR3fb004_007-tls.markers.yaml, hash: 'sha256:0ba1b25a303a7f67f306c03248a0fc328f812549263430e65e8dd9851da03df9'}
+  - {seq: 8, role: markers, filename: assets/KR3fb004_008-tls.markers.yaml, hash: 'sha256:890542a14b54e8840927597566a7711c5e51c62019a3eba68c36354c187e7b79'}
+  - {seq: 9, role: markers, filename: assets/KR3fb004_009-tls.markers.yaml, hash: 'sha256:8e821183d543b7554b9fb0c8663c24c12073f1dc799b15bba6462581c5bc30c1'}
+  - {seq: 10, role: markers, filename: assets/KR3fb004_010-tls.markers.yaml, hash: 'sha256:8523191d850039dfb3663397334611f3fce59f733287c0c26255b9942050df0f'}
+  - {seq: 11, role: markers, filename: assets/KR3fb004_011-tls.markers.yaml, hash: 'sha256:f81e3ee7037ab73d7c8135dac6bcc18db8a30cb64f7647f3c8daa61385cdcf7c'}
+  - {seq: 12, role: markers, filename: assets/KR3fb004_012-tls.markers.yaml, hash: 'sha256:d21489636e7d0f44bad9fde7913c723b0e6ae49e9e349e3504c11decb24cc9f7'}
+  - {seq: 13, role: markers, filename: assets/KR3fb004_013-tls.markers.yaml, hash: 'sha256:0eb211d8ef4f4cb9b27cd1b2f4d1db3eb37b59b05f167a12da70edee94cf98ae'}
+  - {seq: 14, role: markers, filename: assets/KR3fb004_014-tls.markers.yaml, hash: 'sha256:58d8b430240e7600e77a6d9c1b48b5d5bcc4eb9b21f64012aa92de9a05068c69'}
+  - {seq: 15, role: markers, filename: assets/KR3fb004_015-tls.markers.yaml, hash: 'sha256:94394e4972c51b8978d676e9de57165cf73e470565c3287bec96322d924830c4'}
+  - {seq: 16, role: markers, filename: assets/KR3fb004_016-tls.markers.yaml, hash: 'sha256:b1298389f71171afa43965ebd7ec954a615ed3a6ac1e9a7087a24d062c79bc28'}
+  - {seq: 17, role: markers, filename: assets/KR3fb004_017-tls.markers.yaml, hash: 'sha256:675d81a978a407896ab075dcee09cb26a7a77912f54e0682a6148bfdb019dc84'}
+  - {seq: 18, role: markers, filename: assets/KR3fb004_018-tls.markers.yaml, hash: 'sha256:0c1764951d31bf29774999477a703626872b49841d9d404be605a17f82854a71'}
+  - {seq: 19, role: markers, filename: assets/KR3fb004_019-tls.markers.yaml, hash: 'sha256:901ee26dbf6c56130535a9046b057af0da827c66bb2270a3b7548ea0cd8ca11c'}
+  - {seq: 20, role: markers, filename: assets/KR3fb004_020-tls.markers.yaml, hash: 'sha256:dd622d785e55706d2be2c3e1739a19bb1d1b305766fc331d5fbd376470110318'}
+  - {seq: 21, role: markers, filename: assets/KR3fb004_021-tls.markers.yaml, hash: 'sha256:d0849ff8358d0a7a7d80d811e3dccb487a4fabd57788505108b6ae6ab68d0474'}
+  - {seq: 22, role: markers, filename: assets/KR3fb004_022-tls.markers.yaml, hash: 'sha256:4714af1eb1590a6ecf93dc31a7c1d4d2da9ec1f2c135291f885118269cc83e30'}
+  - {seq: 23, role: markers, filename: assets/KR3fb004_023-tls.markers.yaml, hash: 'sha256:cc0f698664051985050c4574f19d8d230a4671cfc1f20fa8abdcb2c0a9f31f8c'}
+  - {seq: 24, role: markers, filename: assets/KR3fb004_024-tls.markers.yaml, hash: 'sha256:345cdd9932b45e6a9ac71b549b7f8c788f2a0f4da10ed4cfc6bcd4ca009ee849'}
+  - {seq: 25, role: markers, filename: assets/KR3fb004_025-tls.markers.yaml, hash: 'sha256:a89f31982ea9f5560ad738e339b225d600c7addf38e7f11c07a628574feb748a'}
+  - {seq: 26, role: markers, filename: assets/KR3fb004_026-tls.markers.yaml, hash: 'sha256:ec9821d087991750b7e72edf000741b9561909f94a592b19cbf604f8b3ba2687'}
+  - {seq: 27, role: markers, filename: assets/KR3fb004_027-tls.markers.yaml, hash: 'sha256:79f6cbdaa6e2086f6dab6d83b47158a9c0da5c56bd757b2086051d5d9cd7fa1f'}
+  - {seq: 28, role: markers, filename: assets/KR3fb004_028-tls.markers.yaml, hash: 'sha256:1da03d16e9097fb3a7641a431b994aef05dfe62571bdb61b1b43e9404bb08a0e'}
+  - {seq: 29, role: markers, filename: assets/KR3fb004_029-tls.markers.yaml, hash: 'sha256:6645c2b76eb41d0c0860f218f491a37f452e9f9d7b64d7c254f023995d059953'}
+  - {seq: 30, role: markers, filename: assets/KR3fb004_030-tls.markers.yaml, hash: 'sha256:47cfd1add215f0aa28e283c6218abefc9cc0e389c02cccf221ec4983784dde4d'}
+  - {seq: 31, role: markers, filename: assets/KR3fb004_031-tls.markers.yaml, hash: 'sha256:dba053a1b3c8fbc9f75ff1c6601ab4cceb47c69678a8077bde421a864a1859fa'}
+  - {seq: 32, role: markers, filename: assets/KR3fb004_032-tls.markers.yaml, hash: 'sha256:4968c9484b214f8fe4d30c03d1ce90083b0fd53e78a8548f7ca5ead5f3f2137b'}
+  - {seq: 33, role: markers, filename: assets/KR3fb004_033-tls.markers.yaml, hash: 'sha256:2160335ebd91124e35d801a2720bba724a9a0810d6d418495f6b00487b039ee8'}
+  - {seq: 34, role: markers, filename: assets/KR3fb004_034-tls.markers.yaml, hash: 'sha256:70bad0efaa0b625eba4b1ab638bb89ccaf2ab85c236bad9c1c2f78e4e8bc9b2e'}
+  - {seq: 35, role: markers, filename: assets/KR3fb004_035-tls.markers.yaml, hash: 'sha256:d0c3612bb326ada12e0340049805786180dd95cdb246c310f1c041ac3d545fcf'}
+  - {seq: 36, role: markers, filename: assets/KR3fb004_036-tls.markers.yaml, hash: 'sha256:be8620374c54d552555f8931e6df7629f4ca336de2111aadd45e256abbbcda11'}
+  - {seq: 37, role: markers, filename: assets/KR3fb004_037-tls.markers.yaml, hash: 'sha256:e68e3efef65e2cb5276b22afa0d962232c9cb7bf94e559d10c7746fa11a26796'}
+  - {seq: 38, role: markers, filename: assets/KR3fb004_038-tls.markers.yaml, hash: 'sha256:61df76d874ec393a3c98d7e186bef7114f923dcf4a91d5e529ad4c2bbabd7027'}
+  - {seq: 39, role: markers, filename: assets/KR3fb004_039-tls.markers.yaml, hash: 'sha256:0b3e9c5365161c66e1b0087bc6183f6d817ca1ad895fb26bddd21f90eb418d19'}
+  - {seq: 40, role: markers, filename: assets/KR3fb004_040-tls.markers.yaml, hash: 'sha256:4b5567b4a033af95c9c3c5da12bc63c0143d7d4d451e585abc4c18957401b374'}
+  - {seq: 41, role: markers, filename: assets/KR3fb004_041-tls.markers.yaml, hash: 'sha256:1a38432fc03d08879ee90205430cc6100212998166a95d59462d2102f99f0373'}
+  - {seq: 42, role: markers, filename: assets/KR3fb004_042-tls.markers.yaml, hash: 'sha256:38fbf3d89206479bb8c0acfebbfc777f211cd26f5b3ee0fb7e459d4e8c780c09'}
+  - {seq: 43, role: markers, filename: assets/KR3fb004_043-tls.markers.yaml, hash: 'sha256:8f04ace632393011acc49b9005967d0d0112618428d025074b892ca9ab51e9ce'}
+  - {seq: 44, role: markers, filename: assets/KR3fb004_044-tls.markers.yaml, hash: 'sha256:6c7f756d358871aabbf2057091db8ab2590b46661b43b1a36e7dc07966625f41'}
+  - {seq: 45, role: markers, filename: assets/KR3fb004_045-tls.markers.yaml, hash: 'sha256:b1815ebaaadacbc081ec70439356467fc077272710a0042cfe2fab846da6b4aa'}
+  - {seq: 46, role: markers, filename: assets/KR3fb004_046-tls.markers.yaml, hash: 'sha256:95823165292fe3b5dceaa91ee2d97833ea24a6a0ebeec2a2643c232638064ede'}
+  - {seq: 47, role: markers, filename: assets/KR3fb004_047-tls.markers.yaml, hash: 'sha256:342a79e7ae3c7bc4452fd5733f4dae17bfb91da19d38a1d8a8c6c12c05926dde'}
+  - {seq: 48, role: markers, filename: assets/KR3fb004_048-tls.markers.yaml, hash: 'sha256:22a2b667ab21898f6b8615f69cf0935c10514fd1a3758f50da6b562fb6a9d958'}
+  - {seq: 49, role: markers, filename: assets/KR3fb004_049-tls.markers.yaml, hash: 'sha256:94d85015e5ec01c6c940267197105da55dc9966c2bc5657d5d20da1733617d05'}
+  - {seq: 50, role: markers, filename: assets/KR3fb004_050-tls.markers.yaml, hash: 'sha256:36c7c567f8f4182e417c3a5d227c7390cb4b0f6cc2ea9c4df825cc77e4de748d'}
+  - {seq: 51, role: markers, filename: assets/KR3fb004_051-tls.markers.yaml, hash: 'sha256:257d99c2026353f66733525820decbe60d36be3e2488e654126d0c0fb9a81af2'}
+  - {seq: 52, role: markers, filename: assets/KR3fb004_052-tls.markers.yaml, hash: 'sha256:70afa3d690d6210a02591deb57ef45e379d05c5b73cc625b5cdb8acbf95effb2'}
+  - {seq: 53, role: markers, filename: assets/KR3fb004_053-tls.markers.yaml, hash: 'sha256:11e8a7e5023c2189926fb3bd612ec6858746d50afb8f4c129af4fbfddee4328b'}
+  - {seq: 54, role: markers, filename: assets/KR3fb004_054-tls.markers.yaml, hash: 'sha256:278145ba8d8e2b2c8238f90f1c11f015d7fe5282cc8510a0a2c5ae39746fef3a'}
+  - {seq: 55, role: markers, filename: assets/KR3fb004_055-tls.markers.yaml, hash: 'sha256:9e3be2c061d3394cfb90be3f990faa73a5f095f38d27f3d26812b68a9122d04e'}
+  - {seq: 56, role: markers, filename: assets/KR3fb004_056-tls.markers.yaml, hash: 'sha256:0e409fcb952f072a9dde55e3e06c763665b14caedbc1ad3bfb45c67d63c72b06'}
+  - {seq: 57, role: markers, filename: assets/KR3fb004_057-tls.markers.yaml, hash: 'sha256:d7d654c2bf8d549164461f1b060d3206bda5a2182be93d55c57429f0fcf505e7'}
+  - {seq: 58, role: markers, filename: assets/KR3fb004_058-tls.markers.yaml, hash: 'sha256:676cba6c747f975025a011cb18bca85d2beed7d99392db0327c400187eab27a6'}
+  - {seq: 59, role: markers, filename: assets/KR3fb004_059-tls.markers.yaml, hash: 'sha256:b332a596f143d8b49f0640bf829a51cc5d9be34388cdf47909ce8b261bad6c95'}
+  - {seq: 60, role: markers, filename: assets/KR3fb004_060-tls.markers.yaml, hash: 'sha256:659cc34ca011a7cbc7025d499d6896706ce6204ac8f27b45c9ce2dafbd0ad649'}
+  - {seq: 61, role: markers, filename: assets/KR3fb004_061-tls.markers.yaml, hash: 'sha256:cc70c76b23717365055c8cec18e22211dae8ed5da9dccb0d658d9a5872f0933c'}
+  - {seq: 62, role: markers, filename: assets/KR3fb004_062-tls.markers.yaml, hash: 'sha256:493d188a3b722073f5e842ac19166c58112a896dcc92d8bc71ae5a9b9e4bc241'}
+  - {seq: 63, role: markers, filename: assets/KR3fb004_063-tls.markers.yaml, hash: 'sha256:15aa5656b00477618d6e5d7a9e0e2c88acfbae03ecd4feafe950de7350862ed8'}
+  - {seq: 64, role: markers, filename: assets/KR3fb004_064-tls.markers.yaml, hash: 'sha256:59c0a48f34b12053a60b05a2b2fb8280142dad2eb0d95ad9c7cc7b155b9f7fbf'}
+  - {seq: 65, role: markers, filename: assets/KR3fb004_065-tls.markers.yaml, hash: 'sha256:7afd4e70b12e6d0c03052ecad5ff9ecdf6200441075333815ae39eeeeb6e9ffc'}
+  - {seq: 66, role: markers, filename: assets/KR3fb004_066-tls.markers.yaml, hash: 'sha256:0f4753a6def578b1e6d91ab4eec6c42899d153f93aa1caa7dcc28a16f2e714e8'}
+  - {seq: 67, role: markers, filename: assets/KR3fb004_067-tls.markers.yaml, hash: 'sha256:9478c98bb2923163ec2721b248e784bb39f0dc6a017653ab5d67b1cdf402d846'}
+  - {seq: 68, role: markers, filename: assets/KR3fb004_068-tls.markers.yaml, hash: 'sha256:1de3ea7aedfdcb6cea82f754ccc2bcad9bb80bacd501937d1ac15a64d6854bff'}
+  - {seq: 69, role: markers, filename: assets/KR3fb004_069-tls.markers.yaml, hash: 'sha256:eda0b45064f74684eac73be95915ca066f59332abcc8877baccc25c6d2ecd164'}
+  - {seq: 70, role: markers, filename: assets/KR3fb004_070-tls.markers.yaml, hash: 'sha256:9e8c4b19dac4cbedf0b993657277be145e4035cae15ea03d411008b9f0a1d451'}
+  - {seq: 71, role: markers, filename: assets/KR3fb004_071-tls.markers.yaml, hash: 'sha256:bbf82f8c4ad1eec9a21820c7761f221f9bbaf73d0a3c17d87b4438e59182ca26'}
+  - {seq: 72, role: markers, filename: assets/KR3fb004_072-tls.markers.yaml, hash: 'sha256:66dc398c5702422c2dcf7d410c2157c270b9ab1c86676beb9538c7ba0893a2a0'}
+  - {seq: 73, role: markers, filename: assets/KR3fb004_073-tls.markers.yaml, hash: 'sha256:db4fe11daf7a8dcc7352ad8c8fd24b81228b3bf28be67a1a92af257acf7b486f'}
+  - {seq: 74, role: markers, filename: assets/KR3fb004_074-tls.markers.yaml, hash: 'sha256:74e9e692571b17be26472a9825f7a22e121ab27ce964f2265a8ad1da237b04d1'}
+  - {seq: 75, role: markers, filename: assets/KR3fb004_075-tls.markers.yaml, hash: 'sha256:4a151e21f7abc853503792691d5adf92db0c33ca5d42796b849d5f3f00361575'}
+  - {seq: 76, role: markers, filename: assets/KR3fb004_076-tls.markers.yaml, hash: 'sha256:7594c2a416f23725fd00308a35da4e946aded449086f0a5e755c8f335c466617'}
+  - {seq: 77, role: markers, filename: assets/KR3fb004_077-tls.markers.yaml, hash: 'sha256:1ee877aeb82923969085febc6fb3088d1c44140313be4ceeb5c524350f7273c1'}
+  - {seq: 78, role: markers, filename: assets/KR3fb004_078-tls.markers.yaml, hash: 'sha256:7b8088936afd4608c3b69f5e11bb4b68019efeb3961e0039ac13d7b6e449ce7c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 250
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 340
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 353
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 348
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 322
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 381
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 382
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 259
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 358
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 330
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 323
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 23
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 24
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 332
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 25
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 26
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 323
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 27
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 28
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 300
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 29
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 30
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 300
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 31
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 32
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 353
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 33
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 34
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 266
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 35
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 36
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 382
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 37
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 38
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 221
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 39
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 40
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 287
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 41
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 42
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 367
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 43
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 44
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 357
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 45
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 46
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 356
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 47
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 48
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 344
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 49
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 50
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 355
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 51
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 52
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 335
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 53
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 54
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 333
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 55
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 56
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 326
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 57
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 58
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 305
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 59
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 60
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 384
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 61
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 62
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 353
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 63
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 64
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 345
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 65
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 66
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 392
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 67
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 68
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 313
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 69
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 70
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 337
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 71
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 72
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 343
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 73
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 74
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 364
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 75
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 76
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 334
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 77
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 78
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 75
+  label: ''
+  type: section
+  level: 1
+hash: sha256:3823046386c5b5442864cf5786782d44c66dc2a0e0f216bb126c7f094a62c5e2
