@@ -13,7 +13,6 @@ markers:
   - {type: line-break, offset: 49, content: '', id: KX_4_dup39, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 63, content: '', id: KR3fb004_tls_001-p39.s5}
   - {type: line-break, offset: 63, content: '', id: KX_5_dup39, _xml_error: duplicate-id, _xml_original_id: KX_5}
-  - {type: substitution, offset: 74, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0294}}
   - {type: xml-element, offset: 75, content: '', id: KR3fb004_tls_078-bkkxmlele1, name: p, role: close}
   back: []
-hash: sha256:510d3bd85b0a6965c858fc8221c4abf8218e4a90d8ea37e12a4d510e13fee798
+hash: sha256:9c55d48637e3aee303e1f108c127f30ab57b6cbf34902d2f5ee8da95e5d9e441
