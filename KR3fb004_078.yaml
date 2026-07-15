@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 佐每慮廢弛而失真傳成化六年具奏修補欽蒙准理又八年矣而無䚺今成化十三年秋而書始備命工鋟梓傳之監臺以報聖恩以益後學推曆君子宜敬謹焉承德郎南京欽天監副貝琳誌
-  hash: sha256:2f39803e108b01ac49dc7fb92f7911d19d3d965d3d73dd9694761e8876b98d29
+  text: 佐每慮廢弛而失真傳成化六年具奏修補欽蒙準理又八年矣而無謠今成化十三年秋而書始備命工鋟梓傳之監臺以報聖恩以益後學推曆君子宜敬謹焉承德郎南京欽天監副貝琳志
+  hash: sha256:b921682abead0e8bbd4638a483734a8aede98064ce25906ace9469e6fcd4e440
 metadata:
   title: 回回曆法釋例
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fb004.xml
-hash: sha256:39e4a52728e68810f7774176bfc6b0501e8f8db8011795dbfa153017102987af
+hash: sha256:04c7ceb9eaaebe59f8f4632c8064cad53c8e81abe8539a887eda0277720b3f9b
